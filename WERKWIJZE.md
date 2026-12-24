@@ -38,7 +38,7 @@ Vaste zaken (logo, sponsorlogo's, clubrecords) staan in `_vast/`.
    - draait `tools/controle.py` en zet ontbrekende zaken als gele "nog te doen"-blokken
 2. **Nalezen** via de link (concept is zichtbaar, maar nog niet in het archief gedeeld).
 3. **Aanvullen**: open punten wegwerken (via Claude of rechtstreeks in `data.json` op GitHub).
-4. **Publiceren**: `concept` op `false`, `gepubliceerd` invullen.
+4. **Publiceren**: `concept` op `false`, `gepubliceerd` invullen, en in `edities.json` de regel `"concept": true` weghalen (pas dan verschijnt de editie in het archief).
 5. **Delen**: link in de WhatsApp-groepen en op neptunusaalst.be. PDF nodig? Onderaan de pagina "Afdrukken / opslaan als PDF".
 
 ## Checklist vóór publicatie

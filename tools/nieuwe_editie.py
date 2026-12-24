@@ -75,7 +75,7 @@ def main():
     archief = ROOT / "edities.json"
     lijst = json.loads(archief.read_text(encoding="utf-8")) if archief.exists() else []
     if not any(e["code"] == code for e in lijst):
-        lijst.insert(0, {"code": code, "periode": periode})
+        lijst.insert(0, {"code": code, "periode": periode, "concept": True})
         archief.write_text(json.dumps(lijst, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"Toegevoegd aan archief: {periode}")
 

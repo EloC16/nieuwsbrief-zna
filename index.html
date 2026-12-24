@@ -25,7 +25,8 @@
 </main>
 <footer>Competitiezwemmen Neptunus Aalst · <a href="https://www.neptunusaalst.be" target="_blank" rel="noopener">neptunusaalst.be</a></footer>
 <script>
-fetch("edities.json", { cache: "no-cache" }).then(r => r.json()).then(lijst => {
+fetch("edities.json", { cache: "no-cache" }).then(r => r.json()).then(alle => {
+  const lijst = alle.filter(e => !e.concept); // concepten niet tonen in het archief
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   document.getElementById("archief").innerHTML = lijst.map((e, i) =>
     `<a class="kaart" href="edities/${esc(e.code)}/"><div><div class="tag">${i === 0 ? "Nieuwste editie" : "Editie"}</div>

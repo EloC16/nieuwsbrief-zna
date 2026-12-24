@@ -1,7 +1,8 @@
 [
   {
     "code": "2026-q4",
-    "periode": "Q4 2026"
+    "periode": "Q4 2026",
+    "concept": true
   },
   {
     "code": "2026-q2q3",
