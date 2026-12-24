@@ -84,6 +84,8 @@ def ontleed(tekst, club):
             continue
         if RE_VOORRONDE.search(lijn) and "Resultaten" in lijn:
             ronde = "voorronde"
+        elif re.search(r"Resultaten\s+Finale\s*$", lijn):  # finale per leeftijdscategorie: medailles + finaleplaatsen
+            ronde = "finale"
         f = RE_FINALE.search(lijn)
         if f and "Resultaten" in lijn or (f and len(lijn.strip()) < 30):
             ronde = (f.group(1) or f.group(2)).upper() + "-finale"
@@ -160,7 +162,9 @@ def main():
         medailles = {1: defaultdict(list), 2: defaultdict(list), 3: defaultdict(list)}
         finales = defaultdict(list)
         for r in rijen:
-            if r["ronde"].endswith("finale"):
+            if r["ronde"] == "finale":
+                finales["Finale"].append(f"{toon(r)} ({r['nummer']}, {r['plaats']}e)")
+            if r["ronde"].endswith("-finale"):
                 finales[r["ronde"]].append(f"{toon(r)} ({r['nummer']}, {r['plaats_in_finale']}e)")
             elif r["ronde"] != "voorronde" and r["plaats"] <= min(a.top, 3):
                 key = (r["achternaam"], toon(r))

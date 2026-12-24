@@ -1,0 +1,283 @@
+{
+  "editie": "2026-q4",
+  "titel": "Nieuwsbrief",
+  "periode": "Q4 2026",
+  "ondertitel": "",
+  "redactie": "",
+  "gepubliceerd": null,
+  "concept": true,
+  "intro": "",
+  "wedstrijden": {
+    "titel": "Wedstrijdnieuws",
+    "voetnoot": "De medailles worden alfabetisch op achternaam vermeld.",
+    "intro": "",
+    "todo": "korte intro schrijven zodra alles binnen is",
+    "items": [
+      {
+        "naam": "Provinciaal Kampioenschap klein bad",
+        "plaats": "Eeklo",
+        "van": "2026-10-03",
+        "tot": "2026-10-04",
+        "goud": [
+          "Lotte B (50SS)",
+          "Lily (200SS)",
+          "Emelie (100VS, 50VS)",
+          "Alicia (50SS)",
+          "Diede (100SS)",
+          "Bavo (100SS, 50SS, 200SS)"
+        ],
+        "zilver": [
+          "Nils (200R)",
+          "Lotte B (100SS, 100VL)",
+          "Gaetan (100W)",
+          "Lily (100SS, 50SS)",
+          "Emelie (50R, 200VS, 100W)",
+          "Jinne (100SS)",
+          "Diede (200SS)",
+          "Seppe (100W)"
+        ],
+        "brons": [
+          "Nils (50R)",
+          "Mathias B (100VS, 50VS)",
+          "Alicia (100SS)",
+          "Jinne (200SS)",
+          "Arman (50SS)",
+          "Tymon (100R)"
+        ]
+      },
+      {
+        "naam": "Memorial Anteunis",
+        "plaats": "Gent",
+        "van": "2026-10-17",
+        "tot": "2026-10-18",
+        "brons": [
+          "Alicia (200SS)",
+          "Bavo (200SS)"
+        ],
+        "todo": "eventueel een zinnetje (aantal deelnemers, PR's)"
+      },
+      {
+        "naam": "Vlaamse Kampioenschappen korte baan",
+        "plaats": "Diksmuide",
+        "van": "2026-10-30",
+        "tot": "2026-11-01",
+        "tekst": "13 zwemmers vertegenwoordigden ZNA op de Vlaamse Kampioenschappen.",
+        "zilver": [
+          "Emelie (50VS, 100VS, 200R)"
+        ],
+        "brons": [
+          "Emelie (50R, 100R, 200VS)"
+        ],
+        "finales": {
+          "A-finale": [
+            "Emelie (100VS, 2e)",
+            "Emelie (100R, 3e)",
+            "Lily (100SS, 5e)"
+          ]
+        }
+      },
+      {
+        "naam": "Open Flanders short course",
+        "plaats": "Mol",
+        "van": "2026-11-06",
+        "tot": "2026-11-08",
+        "tekst": "Gaetan zwom er de 50m vrije slag, 50m en 100m schoolslag en de 100m wisselslag."
+      },
+      {
+        "naam": "LAQUA Superprestige en Speedocup",
+        "plaats": "Leuven",
+        "van": "2026-11-14",
+        "tot": "2026-11-15",
+        "goud": [
+          "Thor (200SS)",
+          "Arman (50SS)"
+        ],
+        "zilver": [
+          "Nina (200W)",
+          "Alicia (50SS)",
+          "Arman (100SS, 200SS)"
+        ],
+        "brons": [
+          "Nina (50VL)",
+          "Mathias B (50VL)",
+          "Thor (100SS)",
+          "Lily (50SS, 100VL)",
+          "Alicia (100SS)",
+          "Jinne (200SS)",
+          "Seppe (100VL)"
+        ],
+        "finales": {
+          "Finales": [
+            "Nina (50R, 8e)",
+            "Nina (50VL, 3e)",
+            "Mathias B (50SS, 7e)",
+            "Mathias B (100SS, 5e)",
+            "Mathias B (50VL, 3e)",
+            "Mathias B (100VS, 8e)",
+            "Mathias B (100VL, 6e)",
+            "Nils (50R, 7e)",
+            "Nils (100VL, 4e)",
+            "Lily (50SS, 3e)",
+            "Lily (100VL, 3e)",
+            "Lily (100VS, 7e)",
+            "Alicia (50SS, 2e)",
+            "Alicia (100SS, 3e)",
+            "Thor (100SS, 3e)",
+            "Geike (50VS, 8e)",
+            "Geike (50R, 5e)",
+            "Diede (400VS, 5e)",
+            "Arman (50SS, 1e)",
+            "Arman (100SS, 2e)",
+            "Seppe (100VS, 7e)",
+            "Seppe (100VL, 3e)"
+          ]
+        }
+      },
+      {
+        "naam": "BK Open klein bad",
+        "plaats": "Sint-Niklaas",
+        "van": "2026-12-18",
+        "tot": "2026-12-20",
+        "tekst": "Gaetan vertegenwoordigde ZNA op het BK Open: 12e op 50m vrije slag, 11e op 50m schoolslag en 13e op 100m schoolslag."
+      },
+      {
+        "naam": "Laatste kans LAQUA",
+        "plaats": "Leuven",
+        "van": "2026-12-27",
+        "todo": "resultaten na dit weekend in de map zetten"
+      }
+    ]
+  },
+  "stages": {
+    "titel": "Stages",
+    "items": [
+      {
+        "titel": "Lignano 2027",
+        "groep": "A-groep en tweedejaars Aspi · paasvakantie",
+        "van": "2027-04-01",
+        "tot": "2027-04-09",
+        "tekst": "Tijdens de paasvakantie trekken de A-groep en de tweedejaars Aspi samen op stage naar Lignano in Italië.",
+        "todo": "nieuwe info (praktisch, betalingen, infomoment)?"
+      },
+      {
+        "titel": "Binnenlandse stage 2027",
+        "groep": "Eerstejaars Aspi, jongeren en startgroep",
+        "tekst": "De eerstejaars Aspi, de jongeren en de startgroep trekken samen op binnenlandse stage.",
+        "todo": "periode en plaats al gekend?"
+      }
+    ]
+  },
+  "kalender": {
+    "titel": "Wedstrijdkalender Q1 2027",
+    "items": [
+      {
+        "naam": "PK lange afstand (O-Vl, W-Vl en Vl-Br)",
+        "plaats": "Brugge",
+        "van": "2027-01-09",
+        "tot": "2027-01-10",
+        "details": "Selectie · 50m"
+      },
+      {
+        "naam": "STW Wintermeeting",
+        "plaats": "Sint-Niklaas",
+        "van": "2027-01-10",
+        "details": "A-groep, Aspi, jongeren · 25m/50m"
+      },
+      {
+        "naam": "Oost-Vlaamse Kampioenschappen (OVK)",
+        "plaats": "Wachtebeke",
+        "van": "2027-01-30",
+        "tot": "2027-01-31",
+        "details": "A-groep, Aspi en jongeren (selectie) · 50m"
+      },
+      {
+        "naam": "Jeugdwedstrijd (enkel voor niet-deelnemers OVK)",
+        "plaats": "Aalst",
+        "van": "2027-02-06",
+        "details": "A-groep, Aspi, jongeren · 50m"
+      },
+      {
+        "naam": "Mega Swim Meet",
+        "plaats": "Gent",
+        "van": "2027-02-20",
+        "tot": "2027-02-21",
+        "details": "A-groep, Aspi, jongeren · 50m"
+      },
+      {
+        "naam": "Groeitraject dag 3",
+        "plaats": "Gent",
+        "van": "2027-02-28",
+        "details": "Startgroep · 25m"
+      },
+      {
+        "naam": "Vlaamse Jeugdkampioenschappen 11-16",
+        "plaats": "",
+        "van": "2027-03-05",
+        "tot": "2027-03-07",
+        "details": "Selectie · 50m"
+      },
+      {
+        "naam": "STW Recordwedstrijd (enkel voor niet-deelnemers VK)",
+        "plaats": "Sint-Niklaas",
+        "van": "2027-03-14",
+        "details": "A-groep, Aspi, jongeren · 25m/50m"
+      },
+      {
+        "naam": "Open Flanders",
+        "plaats": "Antwerpen",
+        "van": "2027-03-19",
+        "tot": "2027-03-21",
+        "details": "Selectie, limiettijden · 50m"
+      },
+      {
+        "naam": "Limietenwedstrijd",
+        "plaats": "Eeklo",
+        "van": "2027-03-29",
+        "details": "A-groep, Aspi, jongeren · 25m"
+      }
+    ]
+  },
+  "extra": {
+    "titel": "Extra",
+    "items": [
+      {
+        "tag": "Veel succes",
+        "titel": "Noah en Xibe zetten een nieuwe stap",
+        "tekst": "Twee vertrouwde gezichten zwemmen voortaan voor een andere club. Noah stapte over naar een Waalse club, zodat hij kan meetrainen met de Waalse federatie. Xibe studeert in Gent en zwemt daarom voortaan bij MEGA.\n\nNoah en Xibe, bedankt voor alle mooie jaren bij Neptunus, en heel veel succes met jullie volgende stap! We blijven jullie met trots volgen.",
+        "todo": "tekst nalezen"
+      },
+      {
+        "tag": "Save the date",
+        "titel": "Gala van de Gouden Drietand",
+        "van": "2027-02-27",
+        "plaats": "Evenementenzaal Okapi Aalst",
+        "todo": "praktische info (uur, inschrijving)?"
+      },
+      {
+        "tag": "Save the date",
+        "titel": "Seizoen 27-28 start op 16 augustus!",
+        "van": "2027-08-16",
+        "tekst": "Door de wijziging in de wedstrijdkalender starten we volgend seizoen al op 16 augustus. Graag volwaardige aanwezigheid op training vanaf dan! Hou hier, in de mate van het mogelijke, rekening mee bij het plannen van reizen, kampen..."
+      }
+    ]
+  },
+  "sponsors": {
+    "titel": "Dank aan onze sponsors",
+    "items": [
+      {
+        "naam": "Pleister- en gyprocwerken Jacob Bart",
+        "logo": "../../assets/sponsors/jacob-bart.png"
+      },
+      {
+        "naam": "Comar Sport",
+        "logo": "../../assets/sponsors/comar-sport.png",
+        "url": "https://www.comarsport.be"
+      },
+      {
+        "naam": "Speedo",
+        "logo": "../../assets/sponsors/speedo.png"
+      }
+    ],
+    "vrij": "Hier is nog een plaatsje vrij. Interesse? Laat het ons weten via cindy.moens@neptunusaalst.be"
+  }
+}
